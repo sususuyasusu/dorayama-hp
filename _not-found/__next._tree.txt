@@ -4,4 +4,4 @@
 :HL["https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;700&family=Noto+Serif+SC:wght@400;700&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"uQ5juQ8iQ7m9TjyQ-Af_j","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"wVuIAIDNPeC11NppuFfgy","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
