@@ -20,7 +20,7 @@ type Product = {
 }
 
 // prices and photos are shared by every language; names and text come from the dictionary
-const PRICES: (string | undefined)[] = ['299', '299', '399', '450', '480', '450〜', '430', undefined]
+const PRICES: (string | undefined)[] = ['299', '320', '420', '450', '480', '450〜', '430', undefined]
 const IMAGES = ['images/40.jpg', 'images/41.jpg', 'images/42.jpg', 'images/43.jpg', 'images/44.jpg', 'images/14.jpg', 'images/53.jpg', 'images/51.jpg']
 
 // 旬どらの欄は、お知らせに載っている最新の旬どら（shun 情報つき）から自動で作る。
