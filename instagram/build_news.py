@@ -2,6 +2,26 @@
 サイトが読む lib/news-data.json を作る。新しい順に並べる。"""
 import json, os
 
+import re
+
+
+def guess_shun(it):
+    """旬どらのお知らせに shun が無いとき、題名「N月の旬どら『商品名』」から作る（2026-12-07 追加）。
+    英中韓は各言語の題名の括弧内・コロンの後を使う。読めなければ None。"""
+    if (it.get('category') or '') != '旬どら':
+        return None
+    m = re.search(r'(\d{1,2})月の旬どら[『「]([^』」]+)[』」]', it.get('title', ''))
+    if not m:
+        return None
+    s = {'month': int(m.group(1)), 'ja': m.group(2)}
+    pats = {'en': r'(?:[:：]\s*|“)([^”]+?)(?:”|$)', 'zh': r'「([^」]+)」', 'ko': r"['‘「]([^'’」]+)['’」]"}
+    for k, p in pats.items():
+        t = (it.get(k) or {}).get('title', '')
+        mm = re.search(p, t)
+        s[k] = mm.group(1).strip() if mm else s['ja']
+    return s
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
 items = []
@@ -25,7 +45,7 @@ for f in os.listdir(os.path.join(HERE, 'news_items')):
         'media': it.get('media'),
         'instagram': f'https://www.instagram.com/p/{code}/',
         'i18n': {k: it[k] for k in ('en', 'zh', 'ko') if it.get(k)},
-        'shun': it.get('shun'),
+        'shun': it.get('shun') or guess_shun(it),
     })
 manual = json.load(open(os.path.join(HERE, 'manual_news.json')))
 items.extend(manual)
@@ -44,6 +64,10 @@ for x in items:
             retired.add(x['slug'])
             continue
     kept.append(x)
+if latest_shun is not None and not latest_shun.get('shun'):
+    raise SystemExit(f'中止: 最新の旬どら「{latest_shun["title"]}」から月と商品名を読めません。'
+                     '題名を「N月の旬どら『商品名』」にするか、news_items に shun を入れてください'
+                     '（このまま公開するとHP商品欄が古い月の文に戻る）')
 retired -= {x['slug'] for x in kept}
 items = kept
 json.dump(sorted(retired), open(RETIRED, 'w'), ensure_ascii=False, indent=1)
