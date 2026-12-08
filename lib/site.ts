@@ -1,4 +1,4 @@
-export const RESERVE_URL = 'https://dorayama.take-eats.jp/'
+export const RESERVE_URL = 'https://dorayama.com/onlineshop/'
 export const INSTAGRAM_URL = 'https://www.instagram.com/dorayama_jp/'
 
 // menu order; the labels for each language are in lib/i18n.ts (nav)

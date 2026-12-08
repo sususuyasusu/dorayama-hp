@@ -78,11 +78,43 @@ def ok(key):
         json.dump(st, open(STATE, 'w'), ensure_ascii=False)
 
 
+SHOP_SYNC = os.path.expanduser('~/dorayama-order/deploy/sakura/shop_shun_sync.py')
+
+
+def shop_sync():
+    """オンラインショップの旬どらも、最新の旬どらのお知らせに合わせる（2026-12-08 本人「インスタと連動して旬どらは切り替わるように」）。
+    毎回の見回りで呼ぶ（アレルゲン待ちで非公開にした品を、成分ノートができ次第公開するため）。失敗してもHP側の結果は変えない。"""
+    if DRY or not os.path.exists(SHOP_SYNC):
+        return
+    try:
+        c, o = run(['/usr/bin/python3', SHOP_SYNC], timeout=600)
+    except Exception as e:
+        c, o = 1, f'ショップの切り替えが動きませんでした（{e}）'
+    line = o.splitlines()[-1] if o else 'ショップの切り替え：出力なし'
+    log('ショップ: ' + line)
+    st = load_state()
+    if c == 0:
+        if st['fail'].pop('shop', None):
+            json.dump(st, open(STATE, 'w'), ensure_ascii=False)
+        if '変更なし' not in line:
+            to_vault(VAULT_LOG, f'- {stamp} 🛒 {line}')
+            notify('オンラインショップの旬どらを切り替えました', line[:120])
+        return
+    n = st['fail'].get('shop', 0) + 1
+    st['fail']['shop'] = n
+    json.dump(st, open(STATE, 'w'), ensure_ascii=False)
+    if n == 1 or n % 6 == 0:   # 初回と、続くときは2〜3日に1回だけ知らせる
+        to_vault(VAULT_PROPOSALS, f'\n- [ ] {stamp} 【ショップ旬どら自動切替】{line}（{n}回目・記録: ~/dorayama-hp/instagram/.work/autopost.log）')
+        to_vault(VAULT_LOG, f'- {stamp} {"⏸" if c == 2 else "❌"} {line}')
+        notify('オンラインショップの旬どら：確認が必要です', line[:120])
+
+
 # 1. 新着を探す
 new_file = os.path.join(WORK, 'new_posts.json')
 code, out = run(['/usr/bin/python3', os.path.join(HERE, 'fetch_latest.py'), new_file], timeout=600)
 log(out.splitlines()[-1] if out else '取得の出力なし')
 if code != 0:
+    shop_sync()   # インスタが読めない日も、ショップ側のアレルゲン待ちの公開などは進める
     fail('fetch', f'Instagramの新着を読めませんでした（{out[-160:]}）', login='ログイン' in out)
 ok('fetch')
 new = json.load(open(new_file))
@@ -96,6 +128,7 @@ for p in other:
 json.dump(st, open(STATE, 'w'), ensure_ascii=False)
 if not shun:
     log('新しい旬どらの投稿なし')
+    shop_sync()
     sys.exit(0)
 
 # 2. お知らせ用に整える（古い投稿から順に）
@@ -152,3 +185,6 @@ msg = f'新しい旬どら「{latest["title"]}」をHPのお知らせに載せ�
 log('✅ ' + msg)
 to_vault(VAULT_LOG, f'- {stamp} ✅ {msg}｜https://dorayama.com/news/{latest["code"]}/')
 notify('HPお知らせを自動更新しました', latest['title'])
+
+# 5. オンラインショップの旬どらも切り替える（HPに保存した投稿写真を使うので、HPの公開のあと）
+shop_sync()

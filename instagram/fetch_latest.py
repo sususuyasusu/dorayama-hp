@@ -51,6 +51,34 @@ def grid_codes(limit):
         close_tab(ref)
 
 
+CAROUSEL_JS = ("(function(){var a=document.querySelector('main article')||document.querySelector('main')||document;var out=[];"
+               "a.querySelectorAll('ul li img').forEach(function(i){if(i.naturalWidth<500)return;"
+               "out.push([Math.round(i.getBoundingClientRect().left),i.currentSrc||i.src])});"
+               "out.sort(function(x,y){return x[0]-y[0]});return JSON.stringify(out.map(function(x){return x[1]}))})()")
+NEXT_JS = ("(function(){var a=document.querySelector('main article')||document.querySelector('main')||document;"
+           "var nx=a.querySelector('button[aria-label=\"次へ\"],button[aria-label=\"Next\"]');if(!nx)return 'none';nx.click();return 'clicked'})()")
+
+
+def carousel(ref):
+    """複数枚の投稿は、めくりながら全部の写真を順に読む（2026-12-08 本人「写真が複数ならその分掲載」）。
+    写真の名前で重ならないようにして、出てきた順に並べる。動画の枚は写真が無いので飛ばされる。"""
+    seen, order = set(), []
+    for _ in range(20):
+        try:
+            srcs = json.loads(sf.js(ref, CAROUSEL_JS) or '[]')
+        except Exception:
+            srcs = []
+        for s in srcs:
+            key = s.split('?')[0].split('/').pop()
+            if key not in seen:
+                seen.add(key)
+                order.append(s)
+        if sf.js(ref, NEXT_JS) != 'clicked':
+            break
+        time.sleep(1.5)
+    return order
+
+
 def read_post(code):
     ref = open_tab(f'https://www.instagram.com/p/{code}/')
     try:
@@ -71,8 +99,9 @@ def read_post(code):
                          "if(f)document.querySelectorAll('img').forEach(function(i){var s=i.currentSrc||i.src||'';"
                          "if(s.indexOf(f)>=0&&i.naturalWidth>w){w=i.naturalWidth;b=s}});return b||og})()")
         ts = int(datetime.datetime.fromisoformat(when.replace('Z', '+00:00')).timestamp()) if when else int(time.time())
+        imgs = carousel(ref) or ([img] if img else [])
         return {'code': code, 'taken_at': str(ts), 'type': '', 'product': '', 'caption': caption,
-                'images': [img] if img else [], 'likes': '0'}
+                'images': imgs, 'likes': '0'}
     finally:
         close_tab(ref)
 
