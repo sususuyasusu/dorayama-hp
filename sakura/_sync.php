@@ -34,6 +34,13 @@ foreach ($files as $f) {
   $out[] = "$f $n";
 }
 // files written by PHP must stay readable by the web server
-$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(__DIR__, FilesystemIterator::SKIP_DOTS), RecursiveIteratorIterator::SELF_FIRST);
+// 2026-12-08: オンラインショップ（/onlineshop）は CGI の実行権限・.env の非公開権限を持つので触らない
+// （ここで 644 に戻したため onlineshop.cgi が動かず、ショップ全体が 500 になった）
+$skip = ['onlineshop'];
+$dir = new RecursiveDirectoryIterator(__DIR__, FilesystemIterator::SKIP_DOTS);
+$flt = new RecursiveCallbackFilterIterator($dir, function ($cur) use ($skip) {
+  return !($cur->isDir() && dirname($cur->getPathname()) === __DIR__ && in_array($cur->getFilename(), $skip, true));
+});
+$it = new RecursiveIteratorIterator($flt, RecursiveIteratorIterator::SELF_FIRST);
 foreach ($it as $p) { @chmod($p->getPathname(), $p->isDir() ? 0755 : 0644); }
 echo "ok\n" . implode("\n", $out) . "\n";
