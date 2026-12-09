@@ -1,5 +1,14 @@
 User-Agent: *
 Allow: /
+Disallow: /onlineshop/admin
+Disallow: /onlineshop/cart
+Disallow: /onlineshop/checkout/
+Disallow: /onlineshop/order/
+Disallow: /onlineshop/done/
+Disallow: /onlineshop/login
+Disallow: /onlineshop/account
+Disallow: /_sync.php
 
 Host: https://dorayama.com
 Sitemap: https://dorayama.com/sitemap.xml
+Sitemap: https://dorayama.com/onlineshop/sitemap.xml
