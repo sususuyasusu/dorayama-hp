@@ -28,6 +28,36 @@
   }
  },
  {
+  "slug": "2026-12-nenmatsu-nenshi",
+  "date": "2026-12-21",
+  "category": "店舗のお知らせ",
+  "title": "年末年始の営業について",
+  "body": [
+   "年末年始の営業についてお知らせいたします。",
+   "12月30日（水）は数量限定販売です。売り切れ次第、閉店いたします。",
+   "12月31日（木）は休業いたします。ご予約は受け付けております。",
+   "1月1日（金）から1月3日（日）までは、12時から16時までの時短営業です。",
+   "皆さまのご来店をお待ちしております。"
+  ],
+  "image": "images/news/2026-12-nenmatsu-nenshi.jpg",
+  "alt": "木の器にのせた、断面の見えるどら山のどらやき",
+  "media": null,
+  "i18n": {
+   "en": {
+    "title": "Year-end and New Year business hours",
+    "summary": "December 30: limited quantities, closing once sold out. December 31: closed (reservations are still accepted). January 1 to 3: shortened hours, 12:00 to 16:00."
+   },
+   "zh": {
+    "title": "年末年初营业安排",
+    "summary": "12月30日限量销售，售完即闭店。12月31日休业（仍接受预订）。1月1日至3日缩短营业时间，12点至16点。"
+   },
+   "ko": {
+    "title": "연말연시 영업 안내",
+    "summary": "12월 30일은 수량 한정 판매로 매진 시 영업을 종료합니다. 12월 31일은 휴업합니다(예약은 받습니다). 1월 1일부터 3일까지는 12시부터 16시까지 단축 영업합니다."
+   }
+  }
+ },
+ {
   "slug": "DgRQ8McknUB",
   "date": "2026-11-28",
   "category": "旬どら",
