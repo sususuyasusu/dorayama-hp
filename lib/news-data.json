@@ -1,5 +1,33 @@
 [
  {
+  "slug": "2026-12-white-christmas-dora",
+  "date": "2026-12-21",
+  "category": "新商品",
+  "title": "クリスマス限定「ホワイトクリスマスどら」",
+  "body": [
+   "12月22日（火）から12月25日（金）までのクリスマス限定で、「ホワイトクリスマスどら」を販売します。",
+   "白あんにピスタチオとホワイトチョコを合わせたまろやかなピスタチオあんに、ふんわりホイップと甘ずっぱい生いちごを重ね、青と銀のアラザンで雪の夜のきらめきを添えました。ふかふかのどら皮でやさしく包んだ、この時季だけのひと品です。",
+   "お一つ720圓（税込）です。門前仲町の店頭でお求めいただけるほか、公式オンラインショップでもご予約いただけます。1日限定30個のため、売り切れの際はご了承ください。"
+  ],
+  "image": "images/news/2026-12-white-christmas-dora.jpg",
+  "alt": "星空と雪を背景にした、いちごとホイップをはさんだホワイトクリスマスどら",
+  "media": null,
+  "i18n": {
+   "en": {
+    "title": "Christmas Limited: \"White Christmas Dora\"",
+    "summary": "From December 22 to 25 only: pistachio bean paste made with white bean paste and white chocolate, topped with whipped cream and fresh strawberries and sprinkled with blue and silver dragées, in our fluffy dorayaki pancakes. 720 yen each (tax included), limited to 30 per day. Available at our Monzen-Nakacho shop or by reservation on our official online shop."
+   },
+   "zh": {
+    "title": "圣诞限定「白色圣诞铜锣烧」",
+    "summary": "12月22日至25日限定：以白豆沙融合开心果与白巧克力制成的开心果馅，搭配鲜奶油与新鲜草莓，并点缀蓝色与银色糖珠，夹在松软的铜锣烧饼皮中。每个720日元（含税），每日限量30个，可在门前仲町店购买，也可在官方网店预订。"
+   },
+   "ko": {
+    "title": "크리스마스 한정 '화이트 크리스마스 도라'",
+    "summary": "12월 22일부터 25일까지 한정으로, 백앙금에 피스타치오와 화이트초콜릿을 더한 피스타치오 앙금에 휘핑크림과 생딸기를 올리고 파란색·은색 아라잔을 뿌린 도라야키입니다. 1개 720엔(세금 포함), 하루 30개 한정이며 몬젠나카초 매장 또는 공식 온라인숍에서 예약하실 수 있습니다."
+   }
+  }
+ },
+ {
   "slug": "DgRQ8McknUB",
   "date": "2026-11-28",
   "category": "旬どら",

@@ -10,11 +10,25 @@
   ],
   "image": "images/media/josei-jishin.jpg",
   "alt": "「女性自身」の誌面に掲載されたどら山のどらやき",
-  "media": {"outlet": "女性自身", "kind": "雑誌", "date": "2025-01", "summary": "おすすめのどらやきとして「どら山便（9個入）」をご紹介いただきました。"},
+  "media": {
+   "outlet": "女性自身",
+   "kind": "雑誌",
+   "date": "2025-01",
+   "summary": "おすすめのどらやきとして「どら山便（9個入）」をご紹介いただきました。"
+  },
   "i18n": {
-   "en": {"title": "Featured in the magazine \"Josei Jishin\"", "summary": "The magazine \"Josei Jishin\" introduced Dorayama as a recommended dorayaki, featuring our nine-piece \"Dorayama-bin\" gift set."},
-   "zh": {"title": "杂志「女性自身」推荐了 Dorayama", "summary": "杂志「女性自身」将 Dorayama 作为推荐的铜锣烧进行介绍，刊登了9个装的「Dorayama 便」组合。"},
-   "ko": {"title": "잡지 「조세이지신」에 소개되었습니다", "summary": "잡지 「조세이지신(女性自身)」에서 추천 도라야키로 Dorayama의 「도라야마 편(9개입)」을 소개해 주셨습니다."}
+   "en": {
+    "title": "Featured in the magazine \"Josei Jishin\"",
+    "summary": "The magazine \"Josei Jishin\" introduced Dorayama as a recommended dorayaki, featuring our nine-piece \"Dorayama-bin\" gift set."
+   },
+   "zh": {
+    "title": "杂志「女性自身」推荐了 Dorayama",
+    "summary": "杂志「女性自身」将 Dorayama 作为推荐的铜锣烧进行介绍，刊登了9个装的「Dorayama 便」组合。"
+   },
+   "ko": {
+    "title": "잡지 「조세이지신」에 소개되었습니다",
+    "summary": "잡지 「조세이지신(女性自身)」에서 추천 도라야키로 Dorayama의 「도라야마 편(9개입)」을 소개해 주셨습니다."
+   }
   }
  },
  {
@@ -28,11 +42,25 @@
   ],
   "image": "images/media/super-j-channel.jpg",
   "alt": "テレビ朝日「スーパーJチャンネル」でどら山の店先からの紹介",
-  "media": {"outlet": "テレビ朝日「スーパーJチャンネル」", "kind": "テレビ", "date": "2026-07", "summary": "「東京10社巡り」で、あんバタどらを取り上げていただきました。"},
+  "media": {
+   "outlet": "テレビ朝日「スーパーJチャンネル」",
+   "kind": "テレビ",
+   "date": "2026-07",
+   "summary": "「東京10社巡り」で、あんバタどらを取り上げていただきました。"
+  },
   "i18n": {
-   "en": {"title": "Featured on TV Asahi's \"Super J Channel\"", "summary": "Our anko butter dora was featured in the \"Tokyo 10 Shrines\" segment of TV Asahi's news programme \"Super J Channel\"."},
-   "zh": {"title": "朝日电视台「Super J Channel」介绍了 Dorayama", "summary": "在朝日电视台新闻节目「Super J Channel」的「东京十社巡礼」单元中，介绍了 Dorayama 的红豆黄油铜锣烧。"},
-   "ko": {"title": "TV 아사히 「슈퍼 J 채널」에 소개되었습니다", "summary": "TV 아사히 「슈퍼 J 채널」의 「도쿄 10사 순례」 코너에서 Dorayama의 앙버터 도라가 소개되었습니다."}
+   "en": {
+    "title": "Featured on TV Asahi's \"Super J Channel\"",
+    "summary": "Our anko butter dora was featured in the \"Tokyo 10 Shrines\" segment of TV Asahi's news programme \"Super J Channel\"."
+   },
+   "zh": {
+    "title": "朝日电视台「Super J Channel」介绍了 Dorayama",
+    "summary": "在朝日电视台新闻节目「Super J Channel」的「东京十社巡礼」单元中，介绍了 Dorayama 的红豆黄油铜锣烧。"
+   },
+   "ko": {
+    "title": "TV 아사히 「슈퍼 J 채널」에 소개되었습니다",
+    "summary": "TV 아사히 「슈퍼 J 채널」의 「도쿄 10사 순례」 코너에서 Dorayama의 앙버터 도라가 소개되었습니다."
+   }
   }
  },
  {
@@ -46,11 +74,25 @@
   ],
   "image": "images/media/new-japan-branding.jpg",
   "alt": "書籍「ニュージャパンブランディング」のどら山の掲載ページ",
-  "media": {"outlet": "書籍「ニュージャパンブランディング」（パイ インターナショナル）", "kind": "書籍", "date": "2026-07", "summary": "どら山のブランドデザインが掲載されました。"},
+  "media": {
+   "outlet": "書籍「ニュージャパンブランディング」（パイ インターナショナル）",
+   "kind": "書籍",
+   "date": "2026-07",
+   "summary": "どら山のブランドデザインが掲載されました。"
+  },
   "i18n": {
-   "en": {"title": "Our design featured in the book \"New Japan Branding\"", "summary": "Dorayama's brand design — noren curtain, packaging and shop — was featured in \"New Japan Branding\", published by PIE International."},
-   "zh": {"title": "Dorayama 的设计刊登于书籍「New Japan Branding」", "summary": "PIE International 出版的书籍「New Japan Branding」刊登了 Dorayama 的品牌设计，包括门帘、包装和店铺。"},
-   "ko": {"title": "서적 「뉴 재팬 브랜딩」에 Dorayama의 디자인이 실렸습니다", "summary": "파이 인터내셔널에서 출간한 「뉴 재팬 브랜딩」에 노렌, 포장, 매장 등 Dorayama의 브랜드 디자인이 소개되었습니다."}
+   "en": {
+    "title": "Our design featured in the book \"New Japan Branding\"",
+    "summary": "Dorayama's brand design — noren curtain, packaging and shop — was featured in \"New Japan Branding\", published by PIE International."
+   },
+   "zh": {
+    "title": "Dorayama 的设计刊登于书籍「New Japan Branding」",
+    "summary": "PIE International 出版的书籍「New Japan Branding」刊登了 Dorayama 的品牌设计，包括门帘、包装和店铺。"
+   },
+   "ko": {
+    "title": "서적 「뉴 재팬 브랜딩」에 Dorayama의 디자인이 실렸습니다",
+    "summary": "파이 인터내셔널에서 출간한 「뉴 재팬 브랜딩」에 노렌, 포장, 매장 등 Dorayama의 브랜드 디자인이 소개되었습니다."
+   }
   }
  },
  {
@@ -65,11 +107,25 @@
   ],
   "image": "images/21.jpg",
   "alt": "どら山の店先",
-  "media": {"outlet": "テレビ朝日「じゅん散歩」", "kind": "テレビ", "date": "2026-05-18", "summary": "門前仲町を歩くコーナーで、どら山 總本鋪をご紹介いただきました。"},
+  "media": {
+   "outlet": "テレビ朝日「じゅん散歩」",
+   "kind": "テレビ",
+   "date": "2026-05-18",
+   "summary": "門前仲町を歩くコーナーで、どら山 總本鋪をご紹介いただきました。"
+  },
   "i18n": {
-   "en": {"title": "Featured on TV Asahi's \"Jun Sanpo\"", "summary": "Our main shop in Monzen-nakacho was featured on TV Asahi's walking programme \"Jun Sanpo\", broadcast on 18 May 2026."},
-   "zh": {"title": "朝日电视台「纯散步」介绍了 Dorayama", "summary": "2026年5月18日播出的朝日电视台「纯散步」节目中，介绍了位于门前仲町的 Dorayama 总本铺。"},
-   "ko": {"title": "TV 아사히 「준산포」에 소개되었습니다", "summary": "2026년 5월 18일 방송된 TV 아사히 「준산포」에서 몬젠나카초의 Dorayama 총본포가 소개되었습니다."}
+   "en": {
+    "title": "Featured on TV Asahi's \"Jun Sanpo\"",
+    "summary": "Our main shop in Monzen-nakacho was featured on TV Asahi's walking programme \"Jun Sanpo\", broadcast on 18 May 2026."
+   },
+   "zh": {
+    "title": "朝日电视台「纯散步」介绍了 Dorayama",
+    "summary": "2026年5月18日播出的朝日电视台「纯散步」节目中，介绍了位于门前仲町的 Dorayama 总本铺。"
+   },
+   "ko": {
+    "title": "TV 아사히 「준산포」에 소개되었습니다",
+    "summary": "2026년 5월 18일 방송된 TV 아사히 「준산포」에서 몬젠나카초의 Dorayama 총본포가 소개되었습니다."
+   }
   }
  },
  {
@@ -84,11 +140,53 @@
   ],
   "image": "images/61.jpg",
   "alt": "熊本県産紅はるかどら",
-  "media": {"outlet": "PR TIMES（プレスリリース配信）", "kind": "ウェブ", "date": "2026-09-01", "summary": "9月の旬どら「紅はるかどら」の発売をお知らせしました。"},
+  "media": {
+   "outlet": "PR TIMES（プレスリリース配信）",
+   "kind": "ウェブ",
+   "date": "2026-09-01",
+   "summary": "9月の旬どら「紅はるかどら」の発売をお知らせしました。"
+  },
   "i18n": {
-   "en": {"title": "Press release on PR TIMES: \"Beni Haruka Dora\"", "summary": "We announced September's seasonal dorayaki, made with Beni Haruka sweet potatoes from Kumamoto, in a press release on PR TIMES on 1 September 2026."},
-   "zh": {"title": "在 PR TIMES 发布「红遥红薯铜锣烧」新闻稿", "summary": "2026年9月1日，配合9月限定的季节铜锣烧（使用熊本县产红遥红薯）发售，我们在 PR TIMES 发布了新闻稿。"},
-   "ko": {"title": "PR TIMES에 「베니하루카 도라」 보도자료 배포", "summary": "2026년 9월 1일, 구마모토현산 베니하루카 고구마를 사용한 9월 한정 계절 도라야키 출시에 맞춰 PR TIMES에 보도자료를 배포했습니다."}
+   "en": {
+    "title": "Press release on PR TIMES: \"Beni Haruka Dora\"",
+    "summary": "We announced September's seasonal dorayaki, made with Beni Haruka sweet potatoes from Kumamoto, in a press release on PR TIMES on 1 September 2026."
+   },
+   "zh": {
+    "title": "在 PR TIMES 发布「红遥红薯铜锣烧」新闻稿",
+    "summary": "2026年9月1日，配合9月限定的季节铜锣烧（使用熊本县产红遥红薯）发售，我们在 PR TIMES 发布了新闻稿。"
+   },
+   "ko": {
+    "title": "PR TIMES에 「베니하루카 도라」 보도자료 배포",
+    "summary": "2026년 9월 1일, 구마모토현산 베니하루카 고구마를 사용한 9월 한정 계절 도라야키 출시에 맞춰 PR TIMES에 보도자료를 배포했습니다."
+   }
+  }
+ },
+ {
+  "slug": "2026-12-white-christmas-dora",
+  "date": "2026-12-21",
+  "category": "新商品",
+  "title": "クリスマス限定「ホワイトクリスマスどら」",
+  "body": [
+   "12月22日（火）から12月25日（金）までのクリスマス限定で、「ホワイトクリスマスどら」を販売します。",
+   "白あんにピスタチオとホワイトチョコを合わせたまろやかなピスタチオあんに、ふんわりホイップと甘ずっぱい生いちごを重ね、青と銀のアラザンで雪の夜のきらめきを添えました。ふかふかのどら皮でやさしく包んだ、この時季だけのひと品です。",
+   "お一つ720圓（税込）です。門前仲町の店頭でお求めいただけるほか、公式オンラインショップでもご予約いただけます。1日限定30個のため、売り切れの際はご了承ください。"
+  ],
+  "image": "images/news/2026-12-white-christmas-dora.jpg",
+  "alt": "星空と雪を背景にした、いちごとホイップをはさんだホワイトクリスマスどら",
+  "media": null,
+  "i18n": {
+   "en": {
+    "title": "Christmas Limited: \"White Christmas Dora\"",
+    "summary": "From December 22 to 25 only: pistachio bean paste made with white bean paste and white chocolate, topped with whipped cream and fresh strawberries and sprinkled with blue and silver dragées, in our fluffy dorayaki pancakes. 720 yen each (tax included), limited to 30 per day. Available at our Monzen-Nakacho shop or by reservation on our official online shop."
+   },
+   "zh": {
+    "title": "圣诞限定「白色圣诞铜锣烧」",
+    "summary": "12月22日至25日限定：以白豆沙融合开心果与白巧克力制成的开心果馅，搭配鲜奶油与新鲜草莓，并点缀蓝色与银色糖珠，夹在松软的铜锣烧饼皮中。每个720日元（含税），每日限量30个，可在门前仲町店购买，也可在官方网店预订。"
+   },
+   "ko": {
+    "title": "크리스마스 한정 '화이트 크리스마스 도라'",
+    "summary": "12월 22일부터 25일까지 한정으로, 백앙금에 피스타치오와 화이트초콜릿을 더한 피스타치오 앙금에 휘핑크림과 생딸기를 올리고 파란색·은색 아라잔을 뿌린 도라야키입니다. 1개 720엔(세금 포함), 하루 30개 한정이며 몬젠나카초 매장 또는 공식 온라인숍에서 예약하실 수 있습니다."
+   }
   }
  }
 ]
