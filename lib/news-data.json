@@ -1,5 +1,35 @@
 [
  {
+  "slug": "2027-nenga-noshi",
+  "date": "2026-12-26",
+  "category": "店舗のお知らせ",
+  "title": "御年賀ののし紙が新しくなりました",
+  "body": [
+   "御年賀ののし紙を、2027年の干支・未（ひつじ）にちなんだ新しい絵柄に変えました。",
+   "明るいオレンジの地に、紅白の水引と三頭の羊をあしらっています。",
+   "公式オンラインショップのご予約で、のしの表書き「御年賀」をお選びいただけます。のし紙と名入れは無料です。",
+   "お持ち帰りは、紙箱（有料）をお選びいただいた場合にお付けできます。全国へお届けする通販は、「どら山便」の箱にお掛けします。",
+   "御年賀は、元日から松の内（関東では1月7日）までのご挨拶です。新年のご挨拶の品に、どうぞご利用ください。"
+  ],
+  "image": "images/news/2027-nenga-noshi.jpg",
+  "alt": "オレンジの地に紅白の水引と三頭の羊を描いた、どら山の御年賀ののし紙",
+  "media": null,
+  "i18n": {
+   "en": {
+    "title": "New design for our New Year gift noshi",
+    "summary": "Our New Year (onenga) noshi, the decorative paper placed on gift boxes, has a new design for 2027, the Year of the Sheep. It is free of charge, name printing included, when you reserve on our official online shop; for pick-up orders, please also select a paper box (charged separately)."
+   },
+   "zh": {
+    "title": "新年贺礼「熨斗纸」换新图案",
+    "summary": "御年贺（新年贺礼）用的熨斗纸，换成了以2027年生肖羊为主题的新图案：明亮的橙色底上绘有红白水引绳结和三只羊。在官方网店预订时即可免费选用（含署名）；到店自取时需另选纸盒（收费）。"
+   },
+   "ko": {
+    "title": "새해 선물용 노시가 새로워졌습니다",
+    "summary": "새해 선물(오넨가)용 노시(선물 상자에 두르는 장식 종이)를 2027년 양띠 해에 맞춘 새 디자인으로 바꾸었습니다. 공식 온라인숍에서 예약하실 때 이름 인쇄까지 무료로 선택하실 수 있으며, 매장 수령 시에는 종이 상자(유료)를 함께 선택해 주세요."
+   }
+  }
+ },
+ {
   "slug": "DhMX0YmjBkA",
   "date": "2026-12-21",
   "category": "新商品",
