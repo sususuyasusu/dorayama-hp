@@ -4,6 +4,8 @@ import json, os
 
 import re
 
+from news_same import same_news
+
 
 def guess_shun(it):
     """旬どらのお知らせに shun が無いとき、題名「N月の旬どら『商品名』」から作る（2026-12-07 追加）。
@@ -49,12 +51,26 @@ for f in os.listdir(os.path.join(HERE, 'news_items')):
     })
 manual = json.load(open(os.path.join(HERE, 'manual_news.json')))
 items.extend(manual)
+auto = os.path.join(HERE, 'auto_media.json')   # media_watch.py が見つけた掲載（2026-12-26〜）
+if os.path.exists(auto):
+    items.extend(json.load(open(auto)))
 items.sort(key=lambda x: (x['date'], x['slug']), reverse=True)
 
 # 旬どらは最新の1件だけ載せる（2026-11-09 本人指示: 過去の旬どらのお知らせは自動で削除）。
 # 外した記事は lib/retired-news.json に残し、組み立て後に retire_pages.py が本番の古いページを消す。
 RETIRED = os.path.join(ROOT, 'lib', 'retired-news.json')
 retired = set(json.load(open(RETIRED))) if os.path.exists(RETIRED) else set()
+# 同じ内容は1件だけ。メディア掲載は手で書いた方、それ以外は Instagram の投稿（投稿へのリンク付き）を残す
+uniq = []
+for x in sorted(items, key=lambda x: (bool(x.get('media')) == bool(x.get('instagram')), x['date'], x['slug'])):
+    twin = next((k for k in uniq if same_news(k, x)), None)
+    if twin:
+        retired.add(x['slug'])
+        print(f'同じ内容なので1件にした: 「{x["title"]}」({x["slug"]}) は載せず {twin["slug"]} を残す')
+    else:
+        uniq.append(x)
+keep = {x['slug'] for x in uniq}
+items = [x for x in items if x['slug'] in keep]
 kept, latest_shun = [], None
 for x in items:
     if x['category'] == '旬どら':

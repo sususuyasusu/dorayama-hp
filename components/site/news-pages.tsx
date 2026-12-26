@@ -127,7 +127,15 @@ export function NewsDetailPage({ lang, slug }: { lang: Lang; slug: string }) {
           <Reveal delay={200} className="mx-auto mt-20 max-w-2xl">
             {body.map((para) => (
               <p key={para} className="font-mincho mb-6 text-[15px] leading-[2.2] tracking-[0.06em] text-paper/90">
-                {para}
+                {para.split(/(https:\/\/[^\s）」]+)/).map((s, i) =>
+                  i % 2 ? (
+                    <a key={i} href={s} target="_blank" rel="noopener noreferrer" className="break-all underline decoration-paper/30 underline-offset-4 hover:text-paper">
+                      {s}
+                    </a>
+                  ) : (
+                    s
+                  ),
+                )}
               </p>
             ))}
             {lang !== 'ja' && item.i18n?.[lang] && (

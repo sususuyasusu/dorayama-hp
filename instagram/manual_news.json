@@ -248,5 +248,38 @@
     "summary": "새해 선물(오넨가)용 노시(선물 상자에 두르는 장식 종이)를 2027년 양띠 해에 맞춘 새 디자인으로 바꾸었습니다. 공식 온라인숍에서 예약하실 때 이름 인쇄까지 무료로 선택하실 수 있으며, 매장 수령 시에는 종이 상자(유료)를 함께 선택해 주세요."
    }
   }
+ },
+ {
+  "slug": "2026-12-tokyo-np-gururi",
+  "date": "2026-12-22",
+  "category": "メディア",
+  "title": "東京新聞デジタル「ぐるり東京」でご紹介いただきました",
+  "body": [
+   "2026年12月22日公開の東京新聞デジタル「ぐるり東京」の門前仲町グルメ特集で、門仲どらやき どら山をご紹介いただきました。",
+   "ふかふか生地のどらやきの手土産として、「あんバターどら」と「めっちゃ抹茶どら」を取り上げていただいています。ありがとうございました。",
+   "記事：https://www.tokyo-np.co.jp/article/532635"
+  ],
+  "image": "images/42.jpg",
+  "alt": "どら山のあんバターどら",
+  "media": {
+   "outlet": "東京新聞デジタル「ぐるり東京」",
+   "kind": "ウェブ",
+   "date": "2026-12-22",
+   "summary": "門前仲町グルメ特集で、手土産のどらやきとしてご紹介いただきました。"
+  },
+  "i18n": {
+   "en": {
+    "title": "Featured on Tokyo Shimbun Digital's \"Gururi Tokyo\"",
+    "summary": "Tokyo Shimbun Digital's \"Gururi Tokyo\" introduced Dorayama in its Monzen-nakacho food feature on 22 December 2026, recommending our fluffy Anbutter and matcha dorayaki as a gift to take home."
+   },
+   "zh": {
+    "title": "东京新闻数字版「ぐるり東京」介绍了 Dorayama",
+    "summary": "2026年12月22日，东京新闻数字版「ぐるり東京」的门前仲町美食特辑介绍了 Dorayama，推荐松软的红豆黄油铜锣烧和抹茶铜锣烧作为伴手礼。"
+   },
+   "ko": {
+    "title": "도쿄신문 디지털 「구루리 도쿄」에 소개되었습니다",
+    "summary": "2026년 12월 22일 도쿄신문 디지털 「구루리 도쿄」의 몬젠나카초 맛집 특집에서 Dorayama의 폭신한 앙버터 도라와 말차 도라가 선물용 도라야키로 소개되었습니다."
+   }
+  }
  }
 ]

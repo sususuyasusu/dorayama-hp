@@ -6,14 +6,15 @@ set -e
 cd ~/dorayama-hp
 # 同時に2つの公開が走ると途中の変更が混ざるため、順番待ちにする（2026-11-09 実際に混ざった）
 LOCK=~/dorayama-hp/.publish.lock
+got=0   # 自分が順番を取れたか（鍵の有無だけだと、30分待った後に割り込んで混ざる・2026-12-26 修正）
 for i in {1..120}; do
-  mkdir $LOCK 2>/dev/null && break
+  mkdir $LOCK 2>/dev/null && { got=1; break; }
   # 2時間以上前の鍵は前回の異常終了の残り物として外す
   [[ -n $(find $LOCK -maxdepth 0 -mmin +120 2>/dev/null) ]] && rmdir $LOCK && continue
   (( i == 1 )) && echo "他の公開が終わるのを待っています"
   sleep 15
 done
-[[ -d $LOCK ]] || { echo "公開の順番待ちが30分を超えたので中止"; exit 1; }
+(( got )) || { echo "公開の順番待ちが30分を超えたので中止"; exit 1; }
 trap 'rmdir $LOCK 2>/dev/null' EXIT
 python3 instagram/download_images.py
 python3 instagram/build_news.py
